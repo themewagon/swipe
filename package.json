@@ -19,12 +19,15 @@
         "url": "https://github.com/themesberg/swipe-one-page-bootstrap-5-template/issues"
     },
     "scripts": {
-        "start": "gulp"
+        "start": "gulp",
+        "build": "gulp build:dist",
+        "publish": "gh-pages -d dist"
     },
     "license": "https://github.com/themesberg/swipe-one-page-bootstrap-5-template/blob/master/LICENSE.md",
     "devDependencies": {
         "browser-sync": "^2.27.10",
         "del": "4.1.1",
+        "gh-pages": "^6.3.0",
         "gulp": "4.0.2",
         "gulp-autoprefixer": "6.1.0",
         "gulp-clean-css": "4.2.0",
